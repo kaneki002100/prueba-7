@@ -1,0 +1,58 @@
+.contenedor{
+    width: 670px;
+    height: 440px;
+    background-color: antiquewhite;
+    margin: 15px;
+    padding: 10px;
+}
+.caja-1{
+    text-align: center;
+    line-height: 200px;    /*colocar el texto en el centro de la caja junto con la altura proporcionada*/
+    width: 200px;
+    height: 200px;
+    background-color: aqua;
+    display: inline-block;
+    margin: 8px;
+}
+.caja-2{
+    text-align: center;
+    line-height: 200px; /*colocar el texto en el centro de la caja*/
+    position: absolute;
+    top: 180px;
+    left: 400px;
+    width: 200px;
+    height: 200px;
+    background-color: greenyellow;
+    display: inline-block;
+    margin: 8px;
+}
+.caja-3{
+    text-align: center;
+    line-height: 200px; /*colocar el texto en el centro de la caja*/
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    display: inline-block;
+    margin: 8px;
+}
+.caja-4{
+    text-align: center;
+    line-height: 200px; /*colocar el texto en el centro de la caja*/
+    width: 650px;
+    height: 200px;
+    background-color: yellow;
+    display: inline-block;
+    margin: 8px;
+}
+.fixed{
+    text-align: center;
+    line-height: 300px; /*colocar el texto en el centro de la caja*/
+    position: fixed;
+    top: 500px;
+    width: 300px;
+    height: 300px;
+    background-color: orange;
+    margin: 8px;
+}
+
+
